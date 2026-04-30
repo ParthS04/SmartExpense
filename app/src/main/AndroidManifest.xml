@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".SmartExpenseApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:icon="@drawable/ic_app_logo"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/MainActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity 
+            android:name=".ViewExpensesActivity"
+            android:theme="@style/ViewExpensesTheme" />
+        <activity 
+            android:name=".CurrencyConverterActivity"
+            android:theme="@style/AppTheme" />
+        <activity 
+            android:name=".BudgetGoalsActivity"
+            android:theme="@style/BudgetGoalsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="Settings"
+            android:theme="@style/AppTheme" />
+    </application>
+
+</manifest>
+
+
+<!--
+Below is a comprehensive project description that covers what the application does, the packages and APIs used, and details about the manifest configuration. You can use this as a project summary on your resume or portfolio:
+
+**SmartExpense**
+
+The SmartExpense App is an Android application developed in Kotlin that enables users to manage their daily expenses, set budget goals, and perform currency conversions. The app offers a user-friendly interface built with Android Jetpack components such as ConstraintLayout, RecyclerView, and CardView. Key functionalities include:
+
+- **Expense Tracking:** Users can add expenses with details like shop name, amount, category, expense notes, and date. Expenses are stored in Firebase Realtime Database for persistent and synchronized data management.
+- **Budget Goals & Alerts:** The app allows users to set budget goals for specific categories (e.g., Groceries, Meals, Utilities, Personal Care, Others). When an expense is added, the app automatically updates the corresponding budget goal's spending and provides alerts if spending approaches the goal limit.
+- **Currency Conversion:** A built-in currency converter enables users to convert amounts between different currencies using a predefined set of exchange rates.
+- **Spending Trend Analysis:** The app includes basic analytical features to display spending trends and monthly summaries, helping users identify patterns and adjust their budgets accordingly.
+
+**Technical Details:**
+
+- **Development Environment:**
+  - Developed using **Kotlin** in **Android Studio**.
+  - Uses **Gradle** for dependency management and build optimization.
+
+- **Key Packages & Libraries:**
+  - **Firebase Realtime Database:** For storing expense and budget goal data.
+  - **Android Jetpack Components:**
+    - **ConstraintLayout** and **RecyclerView** for building responsive UIs.
+    - **Material Design Components** such as Navigation Drawer and FloatingActionButton for a modern user interface.
+  - **CardView:** For visually appealing list items (e.g., expense items and budget goal items).
+
+- **APIs and External Sources:**
+  - The app integrates with **Firebase APIs** for real-time data storage, retrieval, and updates.
+  - It uses built-in Android resources (like `android.R.layout.simple_spinner_item`) for UI components and leverages Material Design guidelines for a consistent look and feel.
+
+- **Manifest Configuration:**
+  - The AndroidManifest.xml file includes necessary permissions such as `INTERNET` for Firebase connectivity.
+  - The manifest is configured with custom themes and icons, including backup content and data extraction rules.
+  - It defines activities such as MainActivity, ViewExpensesActivity, CurrencyConverterActivity, and BudgetGoalsActivity with proper export settings and intent filters for launch.
+
+This project demonstrates hands-on experience with Android application development, integration with external cloud services (Firebase), use of modern UI/UX practices, and effective management of build and deployment processes with Gradle and Android Studio. It reflects a strong understanding of the Android ecosystem and best practices in mobile development.
+
+This description should provide an IT professional with a clear understanding of the app's functionalities, the technologies and APIs involved, and how the app is structured at a technical level.
+-->

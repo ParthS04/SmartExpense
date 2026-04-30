@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<!-- Base application theme -->
+<style name="AppTheme" parent="Theme.MaterialComponents.NoActionBar">
+    <!-- Customize your theme here -->
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+    <item name="colorOnPrimary">@color/colorOnPrimary</item>
+    <item name="colorSecondary">@color/colorSecondary</item>
+    <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+    <item name="colorOnSecondary">@color/colorOnSecondary</item>
+    <item name="android:colorBackground">@color/colorBackground</item>
+    <item name="colorOnBackground">@color/colorOnBackground</item>
+    <item name="colorSurface">@color/colorSurface</item>
+    <item name="colorOnSurface">@color/colorOnSurface</item>
+    <item name="colorError">@color/colorError</item>
+    <item name="colorOnError">@color/colorOnError</item>
+    
+    <!-- Window decor -->
+    <item name="android:windowBackground">@color/colorBackground</item>
+    <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    <item name="android:navigationBarColor">@color/colorPrimaryDark</item>
+    
+    <!-- Text styles -->
+    <item name="android:textColorPrimary">@color/colorOnBackground</item>
+    <item name="android:textColorSecondary">@color/textColorSecondary</item>
+    <item name="android:textColorHint">@color/colorHint</item>
+    
+    <!-- Input styles -->
+    <item name="android:editTextColor">@color/colorOnBackground</item>
+    <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+    <item name="android:popupBackground">@color/colorSurface</item>
+</style>
+
+<!-- Theme for MainActivity -->
+<style name="MainActivityTheme" parent="AppTheme">
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorAccent">@color/colorAccent</item>
+    <item name="android:windowBackground">@color/colorBackground</item>
+</style>
+
+<!-- Theme for ViewExpensesActivity -->
+<style name="ViewExpensesTheme" parent="AppTheme">
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorAccent">@color/colorAccent</item>
+    <item name="android:windowBackground">@color/colorBackground</item>
+</style>
+
+<!-- Theme for BudgetGoalsActivity -->
+<style name="BudgetGoalsActivity" parent="AppTheme">
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorAccent">@color/colorAccent</item>
+    <item name="android:windowBackground">@color/colorBackground</item>
+</style>
+
+<!-- Splash Screen Theme -->
+<style name="SplashTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+    <item name="colorAccent">@color/colorAccent</item>
+    <item name="android:windowBackground">@color/colorBackground</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    <item name="android:navigationBarColor">@color/colorPrimaryDark</item>
+    <item name="android:windowLightStatusBar">false</item>
+</style>
+
+<!-- Text styles -->
+<style name="TextAppearance.App.Headline" parent="TextAppearance.MaterialComponents.Headline6">
+    <item name="android:textColor">@color/colorOnBackground</item>
+</style>
+
+<style name="TextAppearance.App.Body" parent="TextAppearance.MaterialComponents.Body1">
+    <item name="android:textColor">@color/colorOnBackground</item>
+</style>
+
+<style name="TextAppearance.App.Caption" parent="TextAppearance.MaterialComponents.Caption">
+    <item name="android:textColor">@color/textColorSecondary</item>
+</style>
+
+</resources>

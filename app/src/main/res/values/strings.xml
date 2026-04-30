@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SmartExpense</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="view_expenses">View Expenses</string>
+    <string name="currency_converter">Currency Converter</string>
+    <string name="budget_goals">Budget Goals</string>
+    <string name="settings">Settings</string>
+    <string name="shop_name">Shop Name</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="custom_category">Custom Category</string>
+    <string name="add_note">Add Note</string>
+    <string name="note">Note</string>
+    <string name="invalid_amount">Please enter a valid amount</string>
+    <string name="expense_added">Expense added successfully!</string>
+    <string name="expense_failed">Failed to add expense</string>
+    <string name="budget_goal_updated">Budget goal updated</string>
+    <string name="budget_warning">Warning: You\'ve reached %1$d%% of your %2$s budget for %3$s!</string>
+    <string name="no_goal_set">No goal set for category: %1$s</string>
+    <string name="error_updating_goal">Error updating goal</string>
+</resources>

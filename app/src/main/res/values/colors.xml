@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color - Now using the Mint for high-visibility labels -->
+    <color name="colorPrimary">#00D09E</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#00D09E</color>
+    <color name="colorSecondary">#00D09E</color>
+    <color name="colorSecondaryVariant">#00A884</color>
+    
+    <!-- Surface colors -->
+    <color name="colorPrimaryVariant">#252525</color>
+    <color name="colorBackground">#000000</color> <!-- Pure Black for max contrast -->
+    <color name="colorSurface">#1A1A1A</color> <!-- Graphite for cards -->
+    <color name="colorError">#FF5252</color>
+    
+    <!-- Text colors - Pure white for maximum visibility -->
+    <color name="colorOnPrimary">#000000</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorOnSurfaceVariant">#E0E0E0</color>
+    <color name="colorOnError">#FFFFFF</color>
+
+    <!-- UI Component colors -->
+    <color name="colorDivider">#333333</color>
+    <color name="colorCardBackground">#1A1A1A</color>
+    <color name="colorInputBackground">#1A1A1A</color>
+    <color name="colorHint">#B3FFFFFF</color> <!-- Increased opacity (70% white) -->
+    <color name="colorSuccess">#00D09E</color>
+    <color name="colorWarning">#FFC107</color>
+    
+    <!-- Legacy compatibility -->
+    <color name="backgroundColor">#0F0F0F</color>
+    <color name="textColorPrimary">#F5F5F5</color>
+    <color name="textColorSecondary">#B0B0B0</color>
+    <color name="colorSecondaryText">#B0B0B0</color>
+</resources>
+
+
+<!--<color name="colorPrimary">#6200EE</color>-->
+<!--<color name="backgroundColor">#FFFFFF</color>-->
+<!--<color name="colorPrimaryDark">#FF6F00</color>-->
+<!--<color name="colorAccent">#D32F2F</color>-->
+<!--<color name="colorSecondaryText">#757575</color>-->
