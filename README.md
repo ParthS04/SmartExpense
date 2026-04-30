@@ -38,8 +38,10 @@
    ```
 
 2. **Firebase Integration:**
-   - Add your own `google-services.json` from the [Firebase Console](https://console.firebase.google.com/) to the `app/` directory.
-   - Ensure Realtime Database rules allow read/write access (or implement Firebase Auth).
+   - Create a new project in the [Firebase Console](https://console.firebase.google.com/).
+   - Add an Android app with the package name `com.example.smartexpense`.
+   - Download the `google-services.json` and place it in the `app/` directory of this project.
+   - Enable **Realtime Database** and set your security rules.
 
 3. **Build & Run:**
    - Open the project in Android Studio.
